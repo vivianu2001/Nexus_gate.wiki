@@ -1,8 +1,7 @@
 <div dir="rtl">
 
 # NEXUS GATE: ZION 
-[](`Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.001.png)![](Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.002.png)
-
+![Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.001](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.003.jpeg)
 
 
 ### תגית שיווקית:  "בעולם של גבולות, הדיפלומטיה היא הכוח העליון."
