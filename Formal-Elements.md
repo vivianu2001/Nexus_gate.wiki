@@ -13,11 +13,11 @@
 
 **תמונת מסך רעיונית:**  
 
-![`Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.001](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.003.jpeg)
+![Aspose Words 22222a99-684f-4161-8a64-df3d628b6fc7 003](https://github.com/user-attachments/assets/fff24d1f-c51c-488f-b280-a8f4d1d458f9)
 
 ## **רכיבים רשמיים** 
 
-![Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.003.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.004.png)
+![Aspose Words 22222a99-684f-4161-8a64-df3d628b6fc7 004](https://github.com/user-attachments/assets/be051dcd-fdcc-4b4b-bdba-e3898fb14afe)
 
 ## 1. **שחקנים:** 
 
@@ -47,8 +47,7 @@
 
 - **פידבק בזמן אמת: במהלך כל אינטראקציה  עם מבקרים, המשחק מספק לשחקן פידבק מידי על ההחלטות שהוא מקבל - למשל, אם הוא מאפשר למבקר בעל זהות חשודה לעבור, או אם הוא מחמיר מדי בבדיקה. הפידבק המיידי  עוזר לשחקן להבין את השפעת החלטותיו על המטרות שלו.**  
 
-![Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.004.png](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.006.png)
-
+![Aspose Words 22222a99-684f-4161-8a64-df3d628b6fc7 006](https://github.com/user-attachments/assets/c0c9d6ca-00f2-4f7b-b042-8b6a524dddb6)
 
 ## 3. **תהליכים:**  
 **תחילת המשחק (30 השניות הראשונות):**  
@@ -67,7 +66,8 @@
 - **כיצד: השחקן משתמש בעכבר ובמקלדת כדי לבדוק מסמכים, לסרוק פריטים, ולהחליט מה יקרה עם כל מבקר - האם לאשר כניסה, לדחות, או לעכב לבדיקה נוספת.** 
 
 
-![Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.007.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.007.jpeg)
+![Aspose Words 22222a99-684f-4161-8a64-df3d628b6fc7 007](https://github.com/user-attachments/assets/2da0b926-3ebd-4630-9c65-9871f104c23a)
+
 - **סיום המשחק (סיום היום):**  
 - **מי עושה מה: בסיום היום, השחקן מקבל דו"ח מסכם על החלטותיו ועל השפעתן על היחסים עם הפלגים השונים. הדו"ח מספק ניתוח על נקודות תורפה אפשריות בבדיקות ניתוח על נקודות תורפה אפשריות בבדיקות שהשחקן ביצע, ומראה את השפעת החלטותיו על רמת הביטחון והדיפלומטיה בתחנה.** 
 - **איפה ומתי: בסוף כל יום עבודה, השחקן עובר לדו"ח הסיכום באזור ייעודי בעמדת הפיקוח.**
@@ -93,7 +93,7 @@
 - **רמזים  במהלך המשחק: השחקן יקבל רמזים  והנחיות  בשלביה הראשונים  של כל משימה ייחודית , המסבירים  את החוקים והכללים  הנדרשים  להשלמתה.** 
 - **משוב לאחר כל יום עבודה: בסיום כל יום, השחקן יקבל דו"ח עם פידבק על פעולותיו, תוך ציון נקודות לשיפור או הפרות שבוצעו.**  
 
-  ![Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.008.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.22222a99-684f-4161-8a64-df3d628b6fc7.008.jpeg)
+![WhatsApp Image 2024-11-13 at 00 21 05](https://github.com/user-attachments/assets/1f080adc-9513-4d58-80e4-0febdc99ec4c)
 
 ## 5. **משאבים:** 
 - **מוניטין: רמת המוניטין  של השחקן עם הפלגים השונים. כל החלטה משפיעה על מערכות היחסים הדיפלומטיות  של ישראל עם קבוצות גלקטיות מגוונות.** 
@@ -169,7 +169,7 @@
 
       **את השחקן מול עצמו, תוך שהוא נדרש לאזן בין בטחון אישי, חובות מקצועיות, ומחויבות מוסרית .**  
 
-![Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.001.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.001.jpeg)
+![Aspose Words 6e7257fc-a191-4fcb-8632-7f452171a7de 001](https://github.com/user-attachments/assets/a405aaa9-94b8-468e-8889-d847e119e26e)
 
 ## 7. **גבולות:** 
 - **סגור או פתוח: העולם יהיה סגור. המשחק מתרחש כולו במתחם המחסום, המהווה את נקודת הביקורת בין הפלגים השונים. השחקן מוגבל לעבודה בתחנה, ללא אפשרות לעזוב את המחסום.** 
@@ -184,7 +184,7 @@
 - **עניין: המפה כוללת עיצוב עתידני עם פרטים מעניינים , כמו סורקים הולוגרפיים , אזורי המתנה מעוצבים  באופן שונה למבקרים חוצניים  ולבני אדם, ואזור תצוגת נתונים שמעדכן את השחקן על המבקרים הצפויים להגיע.** 
 - **הכוונה: לכל אזור יש מטרה ברורה, כך שהשחקן יידע היכן לבצע כל פעולה. עמדות הבדיקה, אזורי הסריקה, והמסכים שיופיעו  לאורך המסלול יכוונו  את השחקן לפעולות השונות שעליו לבצע ולהחלטות  שעליו לקבל.** 
 
-![Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.002.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.002.jpeg)
+![Aspose Words 6e7257fc-a191-4fcb-8632-7f452171a7de 002](https://github.com/user-attachments/assets/59612509-746d-4da5-a374-452fda33da49)
 
 ## 8. **תוצאות:** 
 
@@ -203,7 +203,7 @@
 
 **המשחק יהיה מורכב ולא "סכום אפס" או שיתופי. הוא יתמקד במערכות יחסים דינמיות עם פלגים שונים, אשר בהם אין מנצח ברור או מנוצח, אלא מערכות יחסים שמתפתחות בהתאם לבחירות השחקן .**  
 
-![Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.003.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.003.jpeg)
+![Aspose Words 6e7257fc-a191-4fcb-8632-7f452171a7de 003](https://github.com/user-attachments/assets/1654dbd1-ec56-4e08-88f8-4139fff611cf)
 
 ## **סקר שוק**
 
@@ -228,7 +228,7 @@
 
 - **רכיבים רשמיים שמדגישים את הייחוד: עולם עתידני, מערכת יחסים דיפלומטית עם פלגים שונים, כלי בדיקה מתקדמים.**
 
-![Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.005.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.005.jpeg)
+![Aspose Words 6e7257fc-a191-4fcb-8632-7f452171a7de 005](https://github.com/user-attachments/assets/d2a132d0-9956-4be7-9530-66b6cdefb97b)
 
 2. **Not Tonight**
 
@@ -242,7 +242,7 @@
 
 - **רכיבים רשמיים שמדגישים את הייחוד: שילוב של תכנים עתידניים, דיפלומטיה  מתקדמת, ואתגרים  בין- גלקטיים.** 
 
-![Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.006.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.006.jpeg)
+![Aspose Words 6e7257fc-a191-4fcb-8632-7f452171a7de 006](https://github.com/user-attachments/assets/80bc38cc-08af-4f7f-8d0f-5e74b0c416ff)
 
 3. **That not my neighbor** 
 
@@ -257,7 +257,7 @@
 
 - **רכיבים  רשמיים  שמדגישים  את הייחוד: הסביבה עתידנית, חוויית  בדיקה דיפלומטית, אינטראקציות  עם חוצנים מגוונים ומערכת של החלטות מוסריות עם השפעה דיפלומטית.**  
 
-![Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.007.jpeg](https://github.com/TwoBitCode/Nexus_gate/blob/main/NEXUS_GATE_FormEl/Aspose.Words.6e7257fc-a191-4fcb-8632-7f452171a7de.007.jpeg)
+![Aspose Words 6e7257fc-a191-4fcb-8632-7f452171a7de 007](https://github.com/user-attachments/assets/953b9e25-5f5b-42e1-a625-ddf9cc784cdc)
 
 - **לסיכום הרכיבים המבדילים המרכזיים:**
 - **שילוב של תכנים עתידניים, דיפלומטיה  מתקדמת, ואתגרים  בין- גלקטיים**
